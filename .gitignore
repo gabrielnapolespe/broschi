@@ -1,0 +1,8 @@
+node_modules
+dist
+.atl
+.superpowers
+.gga
+AGENTS.md
+odd/
+docs/
